@@ -81,7 +81,7 @@ fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 const c=d.contact||{};
 $('#intro').textContent=d.intro||'';
 $('#cv').innerHTML=btn(c.cv,'Download CV');
-document.querySelectorAll('.links').forEach(x=>x.innerHTML=btn(c.github,'GitHub')+btn(c.email&&'mailto:'+c.email,'Email')+(c.phone?`<a class="btn" href="tel:${e(String(c.phone).replace(/[^+\d]/g,''))}">${e(c.phone)}</a>`:''));
+document.querySelectorAll('.links').forEach(x=>x.innerHTML=btn(c.github,'GitHub')+btn(c.email&&'mailto:'+c.email,'Email')+(c.phone?btn('https://wa.me/'+String(c.phone).replace(/\D/g,'').replace(/^00/,'').replace(/^0/,'964'),'Phone'):''));
 $('#ab').innerHTML=String(d.about||'').split(/\n+/).map(p=>`<p>${e(p)}</p>`).join('');
 $('#sk').innerHTML=(d.skills||[]).map(s=>`<div><h3>${e(s.category)}</h3><div class="chips">${(s.items||[]).map(i=>`<span>${e(i)}</span>`).join('')}</div></div>`).join('');
 $('#pr').innerHTML=(d.projects||[]).map(p=>`<article>${url(p.cover)?`<img src="${url(p.cover)}" alt="${e(p.title)} cover" style="width:100%;aspect-ratio:2/1;object-fit:cover;margin-bottom:12px">`:''}<h3>${e(p.title)}</h3><p>${e(p.description)}</p><p class="ser">${e(p.tools)}</p><details><summary>Project details</summary>${[['problem','Problem'],['dataset','Dataset'],['process','Analysis process'],['findings','Key findings']].map(([k,t])=>p[k]?`<p><b>${t}.</b> ${e(p[k])}</p>`:'').join('')}${(p.images||[]).map(i=>url(i)?`<img src="${url(i)}" alt="${e(p.title)} screenshot" style="max-width:100%;margin-top:12px">`:'').join('')}<div class="row">${btn(p.github,'GitHub')}${btn(p.live,'Live dashboard')}</div></details></article>`).join('');
