@@ -1,0 +1,147 @@
+{
+  "intro": "Hi, I’m Nour, a Data Analyst passionate about discovering patterns, transforming information into insights, and building solutions that make data easier to understand.",
+  "about": "I’m Nour, a data enthusiast interested in understanding how information can be transformed into meaningful decisions.\nMy journey combines technical learning, practical analytical projects, research, data collection, and administrative experience.\nI enjoy working with data from different sources, organizing information, exploring patterns, and communicating findings through clear visualizations and reports.\nBeyond technical skills, I value communication, curiosity, creativity, and continuous self-development.\nI’m currently expanding my experience and looking for opportunities to contribute to data-driven teams while growing professionally.",
+  "skills": [
+    {
+      "category": "Data analysis",
+      "items": [
+        "Data Cleaning",
+        "Data Wrangling",
+        "Exploratory Data Analysis",
+        "Data Interpretation",
+        "Statistical Analysis",
+        "Data Organization",
+        "Reporting"
+      ]
+    },
+    {
+      "category": "Programming and databases",
+      "items": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "SQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "category": "Data visualization",
+      "items": [
+        "Power BI",
+        "Tableau",
+        "Excel Dashboards",
+        "Dashboard Development"
+      ]
+    },
+    {
+      "category": "Excel",
+      "items": [
+        "Pivot Tables",
+        "Data Cleaning",
+        "Formulas",
+        "Data Analysis",
+        "Charts",
+        "Reporting"
+      ]
+    },
+    {
+      "category": "Administrative and professional",
+      "items": [
+        "Data Collection",
+        "Information Research",
+        "Documentation",
+        "Report Writing",
+        "Microsoft Office",
+        "Administrative Coordination",
+        "Communication",
+        "Teamwork",
+        "Problem-Solving",
+        "Time Management"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Restaurant Sales Analysis Dashboard",
+      "tools": "Excel, Pivot Tables, Data Visualization",
+      "description": "An analytical project focused on restaurant sales performance.",
+      "problem": "Analyze sales performance, compare product revenue and identify trends.",
+      "dataset": "City, Product, Manager, Monthly Revenue, Order ID, Payment Method, Quantity."
+    },
+    {
+      "title": "Sales Data Analysis Dashboard",
+      "tools": "Tableau Public",
+      "description": "Sales data transformed into interactive dashboards that support business insights.",
+      "problem": "",
+      "dataset": ""
+    },
+    {
+      "title": "Students’ Mental Health Analysis",
+      "tools": "PostgreSQL, SQL",
+      "description": "SQL queries exploring patterns and relationships in students’ mental health data.",
+      "problem": "",
+      "dataset": ""
+    },
+    {
+      "title": "Marketing Campaign Analysis",
+      "tools": "SQL, Excel, Data Analysis",
+      "description": "Understanding campaign performance, user behavior and marketing engagement.",
+      "problem": "",
+      "dataset": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Freelance Data Analyst",
+      "dates": "2026 – Present",
+      "details": "Data collection, cleaning, organization and analysis, Excel reporting, dashboard creation and information research."
+    },
+    {
+      "role": "HR Intern, TLTD HR",
+      "dates": "",
+      "details": "Writing job descriptions and advertisements, application forms, company research, candidate communication, recruitment coordination, reports, templates, documentation and training program support."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Google Data Analytics Professional Certificate"
+    },
+    {
+      "title": "Associate Data Scientist Track, DataCamp"
+    },
+    {
+      "title": "She Codes Too × DataCamp: Data Science in Python Career Track"
+    },
+    {
+      "title": "Excel for Data Analysis"
+    },
+    {
+      "title": "Additional training in Python, SQL and data analytics"
+    }
+  ],
+  "services": [
+    {
+      "title": "Data analysis",
+      "text": "Analyze datasets and extract meaningful business insights."
+    },
+    {
+      "title": "Excel data cleaning and reporting",
+      "text": "Organized tables, pivot summaries and clear reports."
+    },
+    {
+      "title": "Dashboard development",
+      "text": "Dashboards in Excel, Power BI or Tableau."
+    },
+    {
+      "title": "Data collection and research",
+      "text": "Gather, verify and organize information."
+    }
+  ],
+  "contact": {
+    "email": "",
+    "linkedin": "",
+    "github": "https://github.com/1no23",
+    "cv": ""
+  }
+}
