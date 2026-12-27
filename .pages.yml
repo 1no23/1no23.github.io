@@ -1,0 +1,157 @@
+media:
+- name: images
+  label: Images
+  input: media/images
+  output: /media/images
+  rename: safe
+  categories:
+  - image
+- name: documents
+  label: PDF files
+  input: media/files
+  output: /media/files
+  rename: safe
+  extensions:
+  - pdf
+content:
+- name: portfolio
+  label: My Portfolio
+  type: file
+  path: content.json
+  format: json
+  fields:
+  - name: intro
+    label: Home introduction
+    type: text
+  - name: about
+    label: About Me
+    type: text
+  - name: projects
+    label: Projects
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: description
+      label: Short description
+      type: text
+    - name: tools
+      label: Tools used
+      type: string
+    - name: cover
+      label: Cover image
+      type: image
+      options:
+        media: images
+        categories: &id001
+        - image
+    - name: problem
+      label: Problem statement
+      type: text
+    - name: dataset
+      label: Dataset
+      type: text
+    - name: process
+      label: Analysis process
+      type: text
+    - name: findings
+      label: Key findings
+      type: text
+    - name: images
+      label: Screenshots
+      type: image
+      list: true
+      options:
+        media: images
+        categories: *id001
+    - name: github
+      label: GitHub link
+      type: string
+    - name: live
+      label: Live dashboard link
+      type: string
+  - name: certificates
+    label: Certificates
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+      options:
+        media: images
+        categories: *id001
+    - name: pdf
+      label: PDF file
+      type: file
+      options:
+        media: documents
+        extensions: &id002
+        - pdf
+    - name: link
+      label: Verification link
+      type: string
+  - name: skills
+    label: Skills
+    type: object
+    list: true
+    fields:
+    - name: category
+      label: Category
+      type: string
+    - name: items
+      label: Skills
+      type: string
+      list: true
+  - name: experience
+    label: Work experience
+    type: object
+    list: true
+    fields:
+    - name: role
+      label: Role
+      type: string
+    - name: dates
+      label: Dates
+      type: string
+    - name: details
+      label: Details
+      type: text
+  - name: services
+    label: Services
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: text
+      label: Description
+      type: text
+  - name: contact
+    label: CV and contact
+    type: object
+    fields:
+    - name: cv
+      label: CV (PDF)
+      type: file
+      options:
+        media: documents
+        extensions: *id002
+    - name: email
+      label: Email
+      type: string
+    - name: linkedin
+      label: LinkedIn link
+      type: string
+    - name: github
+      label: GitHub link
+      type: string
+settings:
+  content:
+    merge: true
