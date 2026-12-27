@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nour, Data Analyst</title>
+<meta name="description" content="Portfolio of Nour, a Data Analyst in Basra, Iraq.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital@1&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#0B0912;--panel:#171421;--lav:#BFA0FF;--pur:#9B7AE8;--fg:#fff;--mut:#A6A1B3;--line:#2c2740;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,6.5vw,5rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}
+h3{font-size:1.25rem}
+em,.ser{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--lav)}
+p,li,.mut{color:var(--mut)}
+a{color:var(--lav)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:20px;height:64px;align-items:center;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none;font-size:.9rem}
+nav .logo{color:var(--fg);font-size:1.3rem;margin-right:auto}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero>*,.sec>*{min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.btn,button{font:500 .95rem Inter,sans-serif;padding:11px 20px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--fg);cursor:pointer;text-decoration:none}
+.btn:hover,button:hover{border-color:var(--lav)}
+.pri,[aria-pressed=true]{background:var(--lav);color:var(--bg);border-color:var(--lav)}
+:focus-visible{outline:2px solid var(--lav);outline-offset:3px}
+svg.viz{width:100%;display:block;background:radial-gradient(circle at 70% 30%,#9b7ae826,transparent 65%);border-block:1px solid var(--line)}
+circle{transition:cx .9s,cy .9s}
+.sec{display:grid;grid-template-columns:280px 1fr;gap:40px;padding-top:88px;border-top:1px solid var(--line);padding-bottom:88px}
+.lead{font-size:1.25rem;color:var(--fg)}
+.sec p+p{margin-top:14px}
+.tl{list-style:none;padding:0;margin-top:28px;border-left:1px solid var(--pur)}
+.tl li{padding:0 0 22px 22px}
+.tl h3{color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border-bottom:1px solid var(--line);padding:6px 4px;margin-right:12px}
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.proj button{padding:0;text-align:left;border:0;transition:transform .25s}
+.proj button:hover{transform:translateY(-4px)}
+.proj svg{width:100%;background:var(--panel);border-bottom:2px solid var(--pur);margin-bottom:12px}
+.proj p{font-size:.9rem}
+.list>*{border-top:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:500}
+dialog{background:var(--panel);color:var(--fg);border:1px solid var(--pur);border-radius:6px;padding:28px;width:min(680px,92vw);max-height:86vh;margin:auto}
+dialog::backdrop{background:#0b0912e0}
+dl dt{font-family:'Space Grotesk',sans-serif;margin-top:16px}
+dd{color:var(--mut)}
+.shot{border:1px dashed var(--pur);padding:36px 12px;text-align:center;color:var(--mut);margin-top:16px}
+footer{padding:32px 0;border-top:1px solid var(--line)}
+@media(max-width:800px){.hero,.sec,.proj{grid-template-columns:1fr}.sec{gap:24px;padding-top:56px;padding-bottom:56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w" style="width:100%"><a class="logo" href="#home">Nour</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
+<main class="w">
+<header class="hero" id="home"><div><h1>Turning Data Into Meaningful Insights.</h1><p class="ser" style="font-size:1.35rem;margin:18px 0">Curious mind. Analytical thinking. Data-driven decisions.</p><p id="intro"></p><div class="row"><a class="btn pri" href="#projects">View My Projects</a><a class="btn" href="#contact">Let’s Work Together</a><span id="cv"></span></div><div class="row links"></div></div>
+<div><svg class="viz" viewBox="0 0 400 300" role="img" aria-label="Decorative bar chart made of dots"></svg></div></header>
+<section class="sec" id="about"><h2>A Little About Me</h2><div id="ab"></div></section>
+<section class="sec" id="skills"><h2>Skills &amp; Technologies</h2><div class="list" id="sk"></div></section>
+<section class="sec" id="projects"><h2>Featured Projects</h2><div class="proj" id="pr"></div></section>
+<section class="sec" id="experience"><h2>Experience</h2><div class="list" id="ex"></div></section>
+<section class="sec" id="certifications"><h2>Certifications &amp; Education</h2><div class="list" id="ce"></div></section>
+<section class="sec" id="services"><h2>How I Can Help Your Business</h2><div class="list" id="se"></div></section>
+<section class="sec" id="contact"><h2>Let’s Work Together</h2><div><p class="lead">Hiring a data analyst, or have data that needs sorting out? Tell me about it.</p><div class="row links"></div></div></section>
+</main><footer><div class="w mut">Nour, Data Analyst. Basra, Iraq.</div></footer>
+<script>
+const $=s=>document.querySelector(s);
+const e=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^(https?:\/\/|mailto:|\/)/.test(u||'')?e(u):'';
+const btn=(u,t)=>url(u)?`<a class="btn" href="${url(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+[3,5,4,7,6,9,11].forEach((h,i)=>{for(let j=0;j<h*2;j++)$('.viz').innerHTML+=`<circle r="6" fill="${i==6?'#BFA0FF':'#9B7AE8'}" cx="${40+i*52+j%2*16}" cy="${280-(j>>1)*24}"/>`});
+fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+const c=d.contact||{};
+$('#intro').textContent=d.intro||'';
+$('#cv').innerHTML=btn(c.cv,'Download CV');
+document.querySelectorAll('.links').forEach(x=>x.innerHTML=btn(c.linkedin,'LinkedIn')+btn(c.github,'GitHub')+btn(c.email&&'mailto:'+c.email,'Email'));
+$('#ab').innerHTML=String(d.about||'').split(/\n+/).map(p=>`<p>${e(p)}</p>`).join('');
+$('#sk').innerHTML=(d.skills||[]).map(s=>`<div><h3>${e(s.category)}</h3><div class="chips">${(s.items||[]).map(i=>`<span>${e(i)}</span>`).join('')}</div></div>`).join('');
+$('#pr').innerHTML=(d.projects||[]).map(p=>`<article>${url(p.cover)?`<img src="${url(p.cover)}" alt="${e(p.title)} cover" style="width:100%;aspect-ratio:2/1;object-fit:cover;margin-bottom:12px">`:''}<h3>${e(p.title)}</h3><p>${e(p.description)}</p><p class="ser">${e(p.tools)}</p><details><summary>Project details</summary>${[['problem','Problem'],['dataset','Dataset'],['process','Analysis process'],['findings','Key findings']].map(([k,t])=>p[k]?`<p><b>${t}.</b> ${e(p[k])}</p>`:'').join('')}${(p.images||[]).map(i=>url(i)?`<img src="${url(i)}" alt="${e(p.title)} screenshot" style="max-width:100%;margin-top:12px">`:'').join('')}<div class="row">${btn(p.github,'GitHub')}${btn(p.live,'Live dashboard')}</div></details></article>`).join('');
+$('#ex').innerHTML=(d.experience||[]).map(x=>`<div><h3>${e(x.role)}</h3><em>${e(x.dates)}</em><p>${e(x.details)}</p></div>`).join('');
+$('#ce').innerHTML=(d.certificates||[]).map(x=>`<details><summary>${e(x.title)}</summary>${url(x.image)?`<img src="${url(x.image)}" alt="${e(x.title)}" style="max-width:100%">`:''}<div class="row">${btn(x.pdf,'Open PDF')}${btn(x.link,'Verify')}</div></details>`).join('');
+$('#se').innerHTML=(d.services||[]).map(x=>`<div><h3>${e(x.title)}</h3><p>${e(x.text)}</p></div>`).join('');
+}).catch(()=>$('#intro').textContent='Content could not load. Please refresh.');
+</script></body></html>
