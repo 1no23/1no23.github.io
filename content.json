@@ -1,6 +1,56 @@
 {
   "intro": "Hi, I’m Nour, a Data Analyst passionate about discovering patterns, transforming information into insights, and building solutions that make data easier to understand.",
   "about": "I’m Nour, a data enthusiast interested in understanding how information can be transformed into meaningful decisions.\nMy journey combines technical learning, practical analytical projects, research, data collection, and administrative experience.\nI enjoy working with data from different sources, organizing information, exploring patterns, and communicating findings through clear visualizations and reports.\nBeyond technical skills, I value communication, curiosity, creativity, and continuous self-development.\nI’m currently expanding my experience and looking for opportunities to contribute to data-driven teams while growing professionally.",
+  "projects": [
+    {
+      "title": "Restaurant Sales Analysis Dashboard",
+      "description": "An analytical project focused on restaurant sales performance.",
+      "tools": "Excel, Pivot Tables, Data Visualization",
+      "cover": "/media/images/2026-12-22-033733.png",
+      "problem": "Analyze sales performance, compare product revenue and identify trends.",
+      "dataset": "City, Product, Manager, Monthly Revenue, Order ID, Payment Method, Quantity.",
+      "images": [],
+      "live": ""
+    },
+    {
+      "title": "Sales Data Analysis Dashboard",
+      "description": "Sales data transformed into interactive dashboards that support business insights.",
+      "tools": "Tableau Public",
+      "cover": "/media/images/2026-12-07-174444.png",
+      "problem": "",
+      "dataset": "",
+      "images": [],
+      "live": "https://public.tableau.com/views/CustomerShoppingBehaviorAnalysisDashboard_17965687788730/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+    },
+    {
+      "title": "Students’ Mental Health Analysis",
+      "description": "SQL queries exploring patterns and relationships in students’ mental health data.",
+      "tools": "PostgreSQL, SQL",
+      "cover": "/media/images/2026-12-27-173223.png",
+      "problem": "",
+      "dataset": "",
+      "images": [],
+      "github": "https://github.com/1no23/Students-Mental-Health-Analysis"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Google Data Analytics Professional Certificate",
+      "link": "https://www.coursera.org/account/accomplishments/specialization/certificate/TY77II3VJECT"
+    },
+    {
+      "title": "Associate Data Scientist Track, DataCamp",
+      "link": "https://www.datacamp.com/completed/statement-of-accomplishment/track/f451fdd0809e4807f26dd19165462b8c4cdc1760?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
+    },
+    {
+      "title": "She Codes Too × DataCamp: Data Science in Python Career Track",
+      "link": "https://www.datacamp.com/completed/statement-of-accomplishment/track/1b2d67eff4f29fbfa794e8e42f03634e4857574f?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
+    },
+    {
+      "title": "Excel for Data Analysis",
+      "link": "https://udemy-certificate.s3.amazonaws.com/image/UC-2bcadfb6-b19b-426b-975f-1556f1a916ca.jpg?v=1737292344000"
+    }
+  ],
   "skills": [
     {
       "category": "Data analysis",
@@ -61,63 +111,11 @@
       ]
     }
   ],
-  "projects": [
-    {
-      "title": "Restaurant Sales Analysis Dashboard",
-      "tools": "Excel, Pivot Tables, Data Visualization",
-      "description": "An analytical project focused on restaurant sales performance.",
-      "problem": "Analyze sales performance, compare product revenue and identify trends.",
-      "dataset": "City, Product, Manager, Monthly Revenue, Order ID, Payment Method, Quantity."
-    },
-    {
-      "title": "Sales Data Analysis Dashboard",
-      "tools": "Tableau Public",
-      "description": "Sales data transformed into interactive dashboards that support business insights.",
-      "problem": "",
-      "dataset": ""
-    },
-    {
-      "title": "Students’ Mental Health Analysis",
-      "tools": "PostgreSQL, SQL",
-      "description": "SQL queries exploring patterns and relationships in students’ mental health data.",
-      "problem": "",
-      "dataset": ""
-    },
-    {
-      "title": "Marketing Campaign Analysis",
-      "tools": "SQL, Excel, Data Analysis",
-      "description": "Understanding campaign performance, user behavior and marketing engagement.",
-      "problem": "",
-      "dataset": ""
-    }
-  ],
   "experience": [
     {
       "role": "Freelance Data Analyst",
-      "dates": "2026 – Present",
+      "dates": "2024 – Present",
       "details": "Data collection, cleaning, organization and analysis, Excel reporting, dashboard creation and information research."
-    },
-    {
-      "role": "HR Intern, TLTD HR",
-      "dates": "",
-      "details": "Writing job descriptions and advertisements, application forms, company research, candidate communication, recruitment coordination, reports, templates, documentation and training program support."
-    }
-  ],
-  "certificates": [
-    {
-      "title": "Google Data Analytics Professional Certificate"
-    },
-    {
-      "title": "Associate Data Scientist Track, DataCamp"
-    },
-    {
-      "title": "She Codes Too × DataCamp: Data Science in Python Career Track"
-    },
-    {
-      "title": "Excel for Data Analysis"
-    },
-    {
-      "title": "Additional training in Python, SQL and data analytics"
     }
   ],
   "services": [
@@ -139,9 +137,9 @@
     }
   ],
   "contact": {
-    "email": "",
+    "cv": "/media/files/nour-qassem-data-analyst-cv.pdf",
+    "email": "nourqassem21@gmail.com",
     "linkedin": "",
-    "github": "https://github.com/1no23",
-    "cv": ""
+    "github": "https://github.com/1no23"
   }
 }
